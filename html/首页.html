@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XX学校校园风光展示</title>
+<link rel="stylesheet" href="../css/首页.css">
+</head>
+<body>
+
+    <div class="corner-top-left"></div>
+    <div class="corner-top-right"></div>
+    <div class="corner-bottom-left"></div>
+    <div class="corner-bottom-right"></div>
+
+
+    <div class="decor-left">
+        <div class="decor-circle c1"></div>
+        <div class="decor-circle c2"></div>
+        <div class="decor-circle c3"></div>
+    </div>
+    <div class="decor-right">
+        <div class="decor-circle c1"></div>
+        <div class="decor-circle c2"></div>
+        <div class="decor-circle c3"></div>
+    </div>
+
+    <header>
+        <div class="header">
+    <div class="container">
+        <ul class="nav-list">
+            <li><a href="首页.html" class="active">首页</a></li>
+            <li><a href="学习.html">学习区与图书馆</a></li>
+            <li><a href="运动.html">运动场所与园林</a></li>
+            <li><a href="生活.html">食堂与生活站</a></li>
+            <li><a href="本站.html">关于本站</a></li>
+        </ul>
+    </div>
+		</div>
+    </header>
+
+    <section class="banner" id="home">
+        <div class="banner-wrap" id="bannerWrap">
+            <div class="banner-item">
+                <img class="banner-img" src="../图片/食堂.jpeg" alt="学校大门">
+            </div>
+            <div class="banner-item">
+                <img class="banner-img" src="../图片/校大门.jpeg" alt="体育馆">
+            </div>
+            <div class="banner-item">
+                <img class="banner-img" src="../图片/体育馆.jpg" alt="学生食堂">
+            </div>
+        </div>
+        <button class="banner-btn prev" onclick="prevSlide()">&lt;</button>
+        <button class="banner-btn next" onclick="nextSlide()">&gt;</button>
+        <div class="banner-text">
+            <h1>欢迎参观我们的美丽校园</h1>
+            <p>书香满园，青春洋溢，记录校园每一处美好风景</p>
+        </div>
+    </section>
+
+    <section id="intro" class="container">
+        <div class="title-box">
+            <h2>校园简介</h2>
+            <p>悠久办学底蕴，优美校园环境，完善配套设施</p>
+        </div>
+        <div class="intro-wrap">
+            <img class="intro-img" src="../图片/教学楼.jpg" alt="校园全景图">
+            <div class="intro-text">
+                <h3>一座充满活力的现代化校园</h3>
+                <p>我校占地面积广阔，绿化覆盖率高，校园布局合理。校内配套标准化操场、多层学生食堂、现代化教学楼、藏书丰富的图书馆、休闲花园、林荫步道等特色场地。
+                <br><br>
+                这里不仅有浓厚的学习氛围，更有舒适的生活环境。操场承载同学们的运动汗水，食堂提供多样美味餐食，教学楼见证日夜苦读，每一处风景都藏着青春回忆。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="view" class="container" style="background:#f8faff;">
+        <div class="title-box">
+            <h2>校园特色风景</h2>
+            <p>六大标志性场景，带你走遍整个校园</p>
+        </div>
+        <div class="scenic-grid">
+            <a href="playground.html" class="card" id="playground">
+                <img class="card-img" src="../图片/体育馆.jpg" alt="学校操场">
+                <div class="card-body">
+                    <h4>大型体育馆</h4>
+                    <p>400米环形跑道、人工草坪足球场、篮球排球场地。日常体育课、运动会、社团活动都在此开展，是同学们挥洒汗水的运动乐园。</p>
+                </div>
+            </a>
+            <a href="canteen.html" class="card" id="canteen">
+                <img class="card-img" src="../图片/食堂.jpeg" alt="学生食堂">
+                <div class="card-body">
+                    <h4>多功能学生食堂</h4>
+                    <p>多层就餐区域，涵盖中餐、面食、小吃、奶茶窗口，菜品丰富实惠。干净整洁的就餐环境，保障全校师生一日三餐饮食需求。</p>
+                </div>
+            </a>
+            <a href="building.html" class="card">
+                <img class="card-img" src="../图片/教学楼.jpg" alt="教学楼">
+                <div class="card-body">
+                    <h4>现代化教学楼</h4>
+                    <p>多媒体教室、阶梯教室、实验室齐全，采光通风良好。每日朗朗读书声，是全校知识学习的核心区域。</p>
+                </div>
+            </a>
+            <a href="library.html" class="card">
+                <img class="card-img" src="../图片/图书馆.jpg" alt="图书馆">
+                <div class="card-body">
+                    <h4>书香图书馆</h4>
+                    <p>海量藏书、自习阅览区、电子阅读设备齐全，安静舒适，课余自习、课外阅读的最佳场所。</p>
+                </div>
+            </a>
+            <a href="garden.html" class="card">
+                <img class="card-img" src="../图片/散步.jpeg" alt="校园花园">
+                <div class="card-body">
+                    <h4>休闲绿化花园</h4>
+                    <p>花草树木、休闲长椅、景观池塘，课余散步、聊天放松，四季风景各不相同，校园天然氧吧。</p>
+                </div>
+            </a>
+            <a href="gate.html" class="card">
+                <img class="card-img" src="../图片/校大门.jpeg" alt="学校大门">
+                <div class="card-body">
+                    <h4>校园主大门</h4>
+                    <p>学校标志性大门，大气简约，两侧绿植搭配，是入校第一眼看到的校园名片。</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <p>XX学校校园风光展示网站 © 2026 版权所有</p>
+        <p>地址：XX市XX区XX路XX号 | <a href="contact.html">咨询电话：0123-456789</a></p>
+    </footer>
+
+    <script>
+        let index = 0;
+        const wrap = document.getElementById('bannerWrap');
+        function updateSlide(){
+            wrap.style.transform = `translateX(-${index * 100 / 3}%)`;
+        }
+        function nextSlide(){
+            index = index >= 2 ? 0 : index + 1;
+            updateSlide();
+        }
+        function prevSlide(){
+            index = index <= 0 ? 2 : index - 1;
+            updateSlide();
+        }
+        setInterval(nextSlide,3000);
+    </script>
+</body>
+</html>

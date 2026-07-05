@@ -1,0 +1,52 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>意见反馈表单</title>
+<link rel="stylesheet" href="../css/表单.css">
+</head>
+<body>
+<div class="star"></div>
+
+<div class="form-box">
+    <h2 class="form-title">校园站点意见反馈表单</h2>
+    <!-- HTML标准表单 -->
+    <form action="#" method="post">
+        <div class="form-item">
+            <label for="username">您的姓名</label>
+            <input type="text" id="username" name="username" placeholder="请输入真实姓名" required>
+        </div>
+        <div class="form-item">
+            <label for="userclass">身份/班级</label>
+            <input type="text" id="userclass" name="userclass" placeholder="例：2026软件工程1班 / 教职工">
+        </div>
+        <div class="form-item">
+            <label for="mail">联系邮箱</label>
+            <input type="email" id="mail" name="mail" placeholder="用于接收回复通知" required>
+        </div>
+        <div class="form-item">
+            <label for="feedback-type">反馈类型</label>
+            <select id="feedback-type" name="feedback-type">
+                <option value="info">校园信息错误修正</option>
+                <option value="ui">页面视觉/特效优化建议</option>
+                <option value="function">新增功能需求</option>
+                <option value="bug">页面bug报错</option>
+                <option value="other">其他建议</option>
+            </select>
+        </div>
+        <div class="form-item">
+            <label for="msg">详细留言内容</label>
+            <textarea id="msg" name="msg" placeholder="请详细描述你的建议或问题..." required></textarea>
+        </div>
+        <div class="btn-group">
+            <button type="submit" class="submit-btn">提交反馈</button>
+            <button type="reset" class="reset-btn">清空重填</button>
+        </div>
+    </form>
+    <div class="back-link">
+        填写完成后返回 <a href="本站.html">关于本站页面</a>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+@charset "utf-8";
+/* CSS Document */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    min-height: 100vh;
+    background: #020410;
+    font-family: "Microsoft Yahei",sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    position: relative;
+    overflow-x: hidden;
+}
+/* 背景星光特效 */
+.star{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    background-image: radial-gradient(2px 2px,#0cf,transparent);
+    background-size: 300px 300px;
+    opacity: 0.6;
+    animation: twinkle 5s infinite alternate;
+}
+@keyframes twinkle{
+    0%{opacity:0.3}
+    100%{opacity:0.75}
+}
+/* 表单全息卡片容器 */
+.form-box{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 700px;
+    background: rgba(0,15,40,0.15);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(0,240,255,0.3);
+    border-radius: 20px;
+    padding: 45px;
+    overflow: hidden;
+}
+/* 卡片内部扫描线 */
+.form-box::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg,transparent 47%,rgba(0,240,255,0.07) 50%,transparent 53%);
+    animation: scan 7s linear infinite;
+    pointer-events: none;
+}
+@keyframes scan{
+    0%{transform: translateY(-100%)}
+    100%{transform: translateY(100%)}
+}
+.form-title{
+    text-align: center;
+    font-size: 32px;
+    color: #00f0ff;
+    text-shadow: 0 0 12px #00f0ff;
+    margin-bottom: 36px;
+    letter-spacing: 4px;
+}
+/* 表单行通用样式 */
+.form-item{
+    margin-bottom: 26px;
+}
+.form-item label{
+    display: block;
+    color: #cde8ff;
+    font-size: 16px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+/* 输入框全息样式 */
+.form-item input,
+.form-item select,
+.form-item textarea{
+    width: 100%;
+    padding: 14px 18px;
+    background: rgba(0,40,90,0.2);
+    border: 1px solid rgba(0,240,255,0.25);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.4s ease;
+}
+.form-item input:focus,
+.form-item select:focus,
+.form-item textarea:focus{
+    border-color: #00f0ff;
+    box-shadow: 0 0 18px rgba(0,240,255,0.4),inset 0 0 10px rgba(0,240,255,0.08);
+    background: rgba(0,60,110,0.25);
+}
+textarea{
+    min-height: 140px;
+    resize: vertical;
+}
+/* 按钮组 */
+.btn-group{
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 20px;
+}
+button{
+    padding: 14px 42px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+.submit-btn{
+    background: linear-gradient(90deg,#0088ff,#00f0ff);
+    color: #001020;
+    font-weight: bold;
+}
+.reset-btn{
+    background: transparent;
+    border: 1px solid #ff00cc;
+    color: #ffc0e8;
+}
+.submit-btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px #00f0ff;
+}
+.reset-btn:hover{
+    background: rgba(255,0,204,0.15);
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #ff00cc;
+}
+/* 返回链接 */
+.back-link{
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    color: #88bbee;
+    font-size: 15px;
+}
+.back-link a{
+    color: #00f0ff;
+    text-decoration: underline;
+}
